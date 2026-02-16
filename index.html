@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+    <link rel="stylesheet" href="styles/styles.css" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | NFT preview card component</title>
+  </head>
+  <body>
+    <div class="card__outer-wrapper">
+      <div class="card__wrapper">
+        <article class="card">
+          <figure class="card__figure">
+            <div class="card__image-container">
+              <img
+                class="card__image"
+                src="images/image-equilibrium.jpg"
+                alt="photo equilibrium"
+              />
+              <div class="card__image--overlay"></div>
+              <img class="card__image--icon-view" src="images/icon-view.svg" />
+            </div>
+            <figurecaption class="__caption">
+              <a class="card__title" href="#"><h2>Equilibrium #3429</h2></a>
+            </figurecaption>
+          </figure>
+
+          <p class="card__description">
+            Our Equilibrium collection promotes balance and calm.
+          </p>
+
+          <div class="card__meta">
+            <div class="card__price">
+              <img
+                class="card__icon"
+                src="images/icon-ethereum.svg"
+                alt="icon ethereum"
+              />
+              <span class="card__value">0.041 ETH</span>
+            </div>
+            <div class="card__time-left">
+              <img
+                class="card__clock"
+                src="images/icon-clock.svg"
+                alt="clock icon"
+              />
+              <span class="card__time">3 days left</span>
+            </div>
+          </div>
+
+          <footer class="card__footer">
+            <img
+              class="card__avatar"
+              src="images/image-avatar.png"
+              alt="avatar Jules Wyvern"
+            />
+            <span class="card__creator-label">Creation of</span>
+            <a class="card__creator-name" href="#">Jules Wyvern</a>
+          </footer>
+        </article>
+      </div>
+    </div>
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Ravaka Niaina Ratefiarivony</a>.
+    </div>
+  </body>
+</html>
